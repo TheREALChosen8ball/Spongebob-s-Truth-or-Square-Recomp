@@ -4,6 +4,8 @@ This is a recompilation that lets you play **SpongeBob's Truth or Square** (the 
 
 ## ⚠️ Important Disclaimers (Please Read)
 
+ABOUT FAILED BUILD EXIT CODE 1, ALL YOU NEED TO DO IS RUN THE SETUP AGAIN.
+
 **This is not an official release.** This is a fan-made recompilation project using the [ReXGlue](https://github.com/rexglue/rexglue-sdk) runtime. It's provided as-is, for personal use only, with your own legally obtained game files.
 
 **You need your own game dump.** This package does **not** include the game. You'll need an extracted Xbox 360 disc image with `DEFAULT.XEX` at the root. Use [Xbox 360 Iso Extract](https://xbox-360-iso-extract.en.lo4d.com/windows) to extract the contents from your disc image.
@@ -13,6 +15,8 @@ This is a recompilation that lets you play **SpongeBob's Truth or Square** (the 
 **DirectX 12 only.** The Vulkan renderer is currently in the works but for now it uses DirectX 12. The DirectX 12 path is solid.
 
 **Antivirus might complain.** The build outputs an unsigned `.exe`. Windows Defender or other AV might flag it. Ignore it, its safe.
+
+**Vulkan support is being worked on as you read this. It'll be ready by beta 0.2.0 hopefully** 
 
 ---
 
