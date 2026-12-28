@@ -266,4 +266,4 @@ recipient runs setup with their own ISO.
 
 Enjoy Bikini Bottom in 1440p! 🧽🍍
 
-##In loving memory of Stephen Hillenburg (1961–2018). Thank you for creating a show that brought joy to millions.
+## In loving memory of Stephen Hillenburg (1961–2018). Thank you for creating a show that brought joy to millions.
