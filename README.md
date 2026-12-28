@@ -5,12 +5,6 @@ A native Windows x64 recompilation of **SpongeBob's Truth or Square** for the
 and not an emulator frontend: the Xbox 360 code is recompiled to native x64
 code and runs directly on your PC through the ReXGlue recompilation runtime.
 
-**Current development status:** Early access. The game reaches startup movies,
-the main menu and gameplay, but a full playthrough has not been verified. See
-[Known Issues and Limitations](#known-issues-and-limitations) and
-[DEVELOPMENT_STATUS.md](DEVELOPMENT_STATUS.md) for what has and has not been
-tested.
-
 This project does **not** include the original game. You must supply your own
 legally obtained Xbox 360 USA ISO (see [Legal Notice](#legal-notice)).
 
