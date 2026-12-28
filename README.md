@@ -242,8 +242,7 @@ averages and cannot identify individual frame stutters.
 This project does **not** distribute the original game, its assets, or the
 original Xbox 360 executable. You must provide your own legally obtained Xbox
 360 USA ISO. No copyrighted game assets or executables are included in this
-release. Third-party dependencies retain their respective licenses — see
-[DEPENDENCIES.md](DEPENDENCIES.md) and `licenses/`.
+release. Third-party dependencies retain their respective licenses — see `licenses/`.
 
 ## Use of AI
 
